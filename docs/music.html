@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Музыка — сайт Джупина Игоря</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="header">
+    <h1>Сайт Джупина Игоря</h1>
+    <p>Лабораторная работа №6 · БИК2606</p>
+  </header>
+
+  <!-- Панель навигации -->
+  <nav class="nav">
+    <ul><li><a href="index.html">Главная</a></li><li><a href="photos.html">Фотогалерея</a></li><li><a href="music.html">Музыка</a></li><li><a href="video.html">Видео</a></li></ul>
+  </nav>
+
+  <div class="wrapper">
+    <!-- Содержимое страницы -->
+    <main class="content">
+      <h2>Музыка</h2>
+      <p>Ниже — элемент для воспроизведения звукового файла <code>audio/melody.wav</code>
+      (гамма до-мажор, сгенерирована программно).</p>
+      <audio controls>
+        <source src="audio/melody.wav" type="audio/wav">
+        Ваш браузер не поддерживает элемент audio.
+      </audio>
+      <p><a href="index.html">← Вернуться на главную</a></p>
+    </main>
+
+    <!-- Боковая панель -->
+    <aside class="sidebar">
+      <h3>О сайте</h3>
+      <p>Страниц: 4</p>
+      <p>Сейчас открыта: <b>Музыка</b></p>
+      <p id="clock"></p>
+    </aside>
+  </div>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <p>&copy; 2026 Джупин И.О., МТУСИ</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# служебные файлы, которые не нужно хранить в репозитории
+.DS_Store
+Thumbs.db
+__pycache__/
+
+/guestbook.sqlite*

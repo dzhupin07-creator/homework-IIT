@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — сайт Джупина Игоря</title>
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="header">
+    <h1>Сайт Джупина Игоря</h1>
+    <p>Лабораторная работа №6 · БИК2606</p>
+  </header>
+
+  <!-- Панель навигации -->
+  <nav class="nav">
+    <ul><li><a href="index.html">Главная</a></li><li><a href="photos.html">Фотогалерея</a></li><li><a href="music.html">Музыка</a></li><li><a href="video.html">Видео</a></li></ul>
+  </nav>
+
+  <div class="wrapper">
+    <!-- Содержимое страницы -->
+    <main class="content">
+      <h2>Добро пожаловать!</h2>
+      <p>Это учебный сайт, созданный в рамках лабораторной работы №6 «HTML» по дисциплине
+      «Введение в информационные технологии». Сайт состоит из главной страницы и трёх дочерних:
+      фотогалереи, музыкальной страницы и страницы с видео.</p>
+      <h3>Разделы сайта</h3>
+      <ul class="cards">
+        <li><a href="photos.html">📷 Фотогалерея</a> — несколько изображений, вставленных тегом &lt;img&gt;.</li>
+        <li><a href="music.html">🎵 Музыка</a> — проигрыватель звука на теге &lt;audio&gt;.</li>
+        <li><a href="video.html">🎬 Видео</a> — видеоплеер на теге &lt;video&gt;.</li>
+      </ul>
+    </main>
+
+    <!-- Боковая панель -->
+    <aside class="sidebar">
+      <h3>О сайте</h3>
+      <p>Страниц: 4</p>
+      <p>Сейчас открыта: <b>Главная</b></p>
+      <p id="clock"></p>
+    </aside>
+  </div>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <p>&copy; 2026 Джупин И.О., МТУСИ</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
